@@ -58,6 +58,9 @@ agent-tools/
     orca-two-agent-loop/
       SKILL.md
       agents/openai.yaml
+    polish-prompt/
+      SKILL.md
+      agents/openai.yaml
     prepare-adversarial-review/
       SKILL.md
       agents/openai.yaml
@@ -137,6 +140,7 @@ agent-tools/
 | [`grill-me-ten`](skills/grill-me-ten/SKILL.md) | Budgeted interview (initially at most ten questions, with user-approved extensions) to sharpen a request, plan, design, or prompt intent; ranks open decisions by expected value and stops early once nothing more would change what the agent does. |
 | [`mastermind`](skills/mastermind/SKILL.md) | Explicit-only investigative thought partnership that helps uncover the underlying long-term objective and choose the best-supported direction toward it, without closing detailed implementation decisions. |
 | [`orca-two-agent-loop`](skills/orca-two-agent-loop/SKILL.md) | Orca-native manager-engineer workflow with adversarial plan and implementation review. |
+| [`polish-prompt`](skills/polish-prompt/SKILL.md) | Explicit-only prompt editing that checks source materials, asks for useful context the user may have left unstated, and turns drafts or rough notes into one copy-ready prompt in the user’s voice for another agent. |
 | [`prepare-adversarial-review`](skills/prepare-adversarial-review/SKILL.md) | Closed-loop review handoff with a context dossier, canonical Markdown report, and concise relay prompts. |
 | [`prepare-adversarial-review-light`](skills/prepare-adversarial-review-light/SKILL.md) | Lightweight closed-loop handoff with concise prompts and a canonical Markdown review report. |
 | [`prepare-independent-review`](skills/prepare-independent-review/SKILL.md) | Explicit-only, short review prompt conveying the original problem and constraints; asks the reviewer to reason independently before inspecting the implementation. |
@@ -175,6 +179,7 @@ npx skills@latest add fishstoryyy/agent-tools --skill grill-me-light
 npx skills@latest add fishstoryyy/agent-tools --skill grill-me-ten
 npx skills@latest add fishstoryyy/agent-tools --skill mastermind
 npx skills@latest add fishstoryyy/agent-tools --skill orca-two-agent-loop
+npx skills@latest add fishstoryyy/agent-tools --skill polish-prompt
 npx skills@latest add fishstoryyy/agent-tools --skill prepare-adversarial-review
 npx skills@latest add fishstoryyy/agent-tools --skill prepare-adversarial-review-light
 npx skills@latest add fishstoryyy/agent-tools --skill prepare-independent-review
