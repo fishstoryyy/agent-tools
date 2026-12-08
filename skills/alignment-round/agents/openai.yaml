@@ -1,0 +1,7 @@
+interface:
+  display_name: "Alignment Round"
+  short_description: "Budgeted interview to clarify intent before work"
+  default_prompt: "Use $alignment-round to sharpen this request with an initial budget of ten high-value questions, asking me to approve more if needed."
+
+policy:
+  allow_implicit_invocation: false
