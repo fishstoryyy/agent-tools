@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prepare Transcript"
+  short_description: "Write a Claude Code session's full conversation to one text file"
+  default_prompt: "Use $prepare-transcript to write this session's full conversation to a text file and give me a first message for a fresh session."
+
+policy:
+  allow_implicit_invocation: false

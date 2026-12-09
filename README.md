@@ -70,6 +70,10 @@ agent-tools/
     prepare-independent-review/
       SKILL.md
       agents/openai.yaml
+    prepare-transcript/
+      SKILL.md
+      agents/openai.yaml
+      scripts/prepare_transcript.py
     session-companion/
       SKILL.md
       agents/openai.yaml
@@ -144,6 +148,7 @@ agent-tools/
 | [`prepare-adversarial-review`](skills/prepare-adversarial-review/SKILL.md) | Closed-loop review handoff with a context dossier, canonical Markdown report, and concise relay prompts. |
 | [`prepare-adversarial-review-light`](skills/prepare-adversarial-review-light/SKILL.md) | Lightweight closed-loop handoff with concise prompts and a canonical Markdown review report. |
 | [`prepare-independent-review`](skills/prepare-independent-review/SKILL.md) | Explicit-only, short review prompt conveying the original problem and constraints; asks the reviewer to reason independently before inspecting the implementation. |
+| [`prepare-transcript`](skills/prepare-transcript/SKILL.md) | Explicit-only. Writes a Claude Code session's whole conversation (every user and Claude message since the first, across compactions, with tool calls removed) to one text file, and gives a paste-ready first message for a fresh session. An alternative to `/compact` that keeps every word. |
 | [`session-companion`](skills/session-companion/SKILL.md) | Live coach for a separate Claude Code, Codex, or OMP session: reconstructs dialogue, supports refreshes and Codex thread UUIDs, and helps you understand and steer the conversation. Allows isolated temporary research without modifying project/session files or messaging the other agent. |
 | [`session-context`](skills/session-context/SKILL.md) | Explicit-only context loading from another Claude Code, Codex, or OMP session, followed by the current task. Accepts a JSONL path or Codex thread UUID. |
 | [`settle`](skills/settle/SKILL.md) | Explicit-only, rigorous interviewing that turns a software-engineering request into a decision-ready goal artifact without planning or implementation. |
@@ -183,6 +188,8 @@ npx skills@latest add fishstoryyy/agent-tools --skill polish-prompt
 npx skills@latest add fishstoryyy/agent-tools --skill prepare-adversarial-review
 npx skills@latest add fishstoryyy/agent-tools --skill prepare-adversarial-review-light
 npx skills@latest add fishstoryyy/agent-tools --skill prepare-independent-review
+# Claude Code only
+npx skills@latest add fishstoryyy/agent-tools --skill prepare-transcript
 # Claude Code, Codex (JSONL path or thread UUID), and OMP
 npx skills@latest add fishstoryyy/agent-tools --skill session-companion
 npx skills@latest add fishstoryyy/agent-tools --skill session-context
