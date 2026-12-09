@@ -240,8 +240,8 @@ def main():
     print()
     print("first message for the fresh session:")
     print(
-        f"We're continuing a conversation from another session. Read {out} in full before doing anything else: "
-        "every line, in consecutive chunks until the end, without skimming or sampling. It is our whole "
+        f"We're continuing a conversation from another session. Read {out} in full, to the end, before doing "
+        "anything else. It is our whole "
         "conversation with tool calls removed. Files on disk are the current truth if they differ from what "
         "the conversation says. When you're done, tell me in a few lines where things stand and what's open, "
         "then wait for me."
