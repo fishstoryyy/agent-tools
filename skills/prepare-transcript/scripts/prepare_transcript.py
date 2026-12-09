@@ -241,10 +241,10 @@ def main():
     print("first message for the fresh session:")
     print(
         f"We're continuing a conversation from another session. Read {out} in full, to the end, before doing "
-        "anything else. It is our whole "
-        "conversation with tool calls removed. Files on disk are the current truth if they differ from what "
-        "the conversation says. When you're done, tell me in a few lines where things stand and what's open, "
-        "then wait for me."
+        "anything else. It is our whole conversation with tool calls removed. The conversation records what "
+        "we discussed and decided; the files (code, docs, notes) hold what was actually built and written down. "
+        "When the work touches a file, read it rather than working from the conversation's account of it. "
+        "When you're done, tell me in a few lines where things stand and what's open, then wait for me."
     )
 
 
