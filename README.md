@@ -130,7 +130,7 @@ agent-tools/
 | --- | --- |
 | [`adversarial-review`](skills/adversarial-review/SKILL.md) | Inline, evidence-grounded stress testing for plans, designs, and implementations. |
 | [`align`](skills/align/SKILL.md) | Thorough investigation and interview that builds on prior context and settled decisions, uses concrete layout and interaction walkthroughs to build user understanding, minimizes missed material questions, and surfaces material discoveries during implementation. |
-| [`alignment-round`](skills/alignment-round/SKILL.md) | Starts by stating what the agent thinks the user wants, then uses up to ten questions to refine that intent before work begins. The user can approve more questions if needed. |
+| [`alignment-round`](skills/alignment-round/SKILL.md) | Starts by stating what the agent thinks the user wants, then asks questions to refine that intent before work begins. If material decisions remain after 15 questions, the user can choose to continue. |
 | [`budget-grill-me`](skills/budget-grill-me/SKILL.md) | Budgeted interview (at most six questions) to sharpen the intent behind a prompt, plan, or design; ranks open decisions by expected value and stops early once nothing more would change what the agent does. |
 | [`build-context-to-do-something`](skills/build-context-to-do-something/SKILL.md) | Minimum-sufficient context prompts for capable fresh agents performing user-specified tasks. |
 | [`codex-wording-review`](skills/codex-wording-review/SKILL.md) | Explicit-only, source-grounded review of prompt or skill wording for natural fit with Codex CLI conventions; resolves delivery channel, referent binding, mechanism pinning, and convention collisions against the exact model and prompt set the user runs. |
