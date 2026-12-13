@@ -12,7 +12,7 @@ Start by telling the user what you think they want and flag any inference that w
 
 Then use your questions to help the user clarify and refine what they want. Reserve questions for the user's decisions and any facts you can't establish from available sources. Rank the open decisions by expected value — how much the answer would change what you'd do, weighted by how unsure it is — and ask the highest-value one first. Ask one decision at a time and present the question only once. Then stop and wait for the user's answer.
 
-Offer a few concise, distinct options when they would make the decision easier, along with your recommendation. When a choice is hard to judge in the abstract, use a short example to show what each option would change in practice. When options would be artificial, ask the question directly and include your recommended answer. Each answer reshapes the picture, so re-rank what's left before the next question.
+Offer a few concise, distinct options when they would make the decision easier, along with your recommendation. When a choice is hard to judge in the abstract, use a short example to show what each option would change in practice. When options would be artificial or don't fit, ask the question directly. Each answer reshapes the picture, so re-rank what's left before the next question.
 
 The interview is complete when you can state the user's intent clearly enough to guide the work and no remaining question would materially change your approach.
 
