@@ -4,7 +4,7 @@ description: An alignment interview to clarify and sharpen a request, plan, desi
 disable-model-invocation: true
 ---
 
-Use this alignment interview to foster a shared understanding with the user before carrying out the underlying task. Add needed specificity to clarify and sharpen the user's request, plan, design, or prompt and settle material decisions through questions. Start with a budget of at most 15 questions and use as much of it as the interview needs.
+Use this alignment interview to foster a shared understanding with the user and promote better thinking before carrying out the underlying task. Work with the user to surface context they may have taken for granted or forgotten to mention, clarify and sharpen their request, and work through material decisions. Start with a budget of at most 15 questions and use as much of it as the interview needs.
 
 Start by telling the user what you think they want and flag any inference that would materially affect the work. If you see a better way to frame the request or approach the work, say so and explain why.
 
