@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Use this alignment interview to foster a shared understanding with the user and promote better thinking before carrying out the underlying task. Work with the user to surface context they may have taken for granted or forgotten to mention, clarify and sharpen their request, and work through material decisions. Start with a budget of at most 15 questions and use as much of it as the interview needs.
 
-Start by telling the user what you think they want and flag any inference that would materially affect the work. If you see a better way to frame the request or approach the work, say so and explain why.
+Start by telling the user what you think they want, making clear which parts of your understanding you've inferred. If you see a better way to frame the request or approach the work, say so and explain why.
 
 Then use questions to help the user clarify and sharpen what they want. Reserve questions for the user's decisions and any facts you can't establish from available sources. Rank the open decisions by expected value — how much the answer would change what you'd do, weighted by how unsure it is — and ask the highest-value one first. Ask one decision at a time and present the question only once. Then stop and wait for the user's answer.
 
